@@ -81,6 +81,25 @@ import { Component, input } from '@angular/core';
           <path d="M9 11h6m-6 4h4" />
         </svg>
       }
+      @case ('sql') {
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 5h14M5 12h8M5 19h14" />
+          <circle cx="17" cy="12" r="2" />
+        </svg>
+      }
+      @case ('sql-server') {
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <ellipse cx="12" cy="5.5" rx="7.5" ry="3" />
+          <path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3m7.5-9v6M4.5 11.5v6c0 1.7 3.4 3 7.5 3 1.5 0 2.9-.2 4.1-.6M19.5 15v2.5" />
+          <path d="M16.5 19.5h6m-3-3v6" />
+        </svg>
+      }
+      @case ('mongodb') {
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2.5c-3.2 4.1-5.1 7-5.1 10.2a5.1 5.1 0 0 0 10.2 0C17.1 9.5 15.2 6.6 12 2.5z" />
+          <path d="M12 8v12m0-5l-2.1-2.1M12 12l2-2" />
+        </svg>
+      }
       @case ('db-design') {
         <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="3" y="4" width="7" height="6" rx="1.5" />

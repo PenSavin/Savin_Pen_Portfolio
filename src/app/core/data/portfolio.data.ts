@@ -11,12 +11,12 @@ export const PERSONAL_PROFILE = {
   portraitAlt: 'Pen Savin - Full Stack Developer',
   cvPath: 'assets/cv/Pen_Savin_CV.pdf',
   cvFileName: 'Pen_Savin_Full_Stack_Developer_CV.pdf',
-  // Placeholder email & LinkedIn until actual public URLs are provided
-  emailPlaceholder: 'pen.savin.dev@example.com',
-  isEmailPlaceholder: true,
+  // Public contact email; LinkedIn remains a placeholder until its URL is confirmed.
+  emailPlaceholder: 'Savinpen65@gmail.com',
+  isEmailPlaceholder: false,
   githubUrl: 'https://github.com/PenSavin',
-  linkedinUrl: 'https://www.linkedin.com/in/pen-savin-placeholder',
-  isLinkedinPlaceholder: true,
+  linkedinUrl: 'https://www.linkedin.com/in/savin-pen-6807b536a',
+  isLinkedinPlaceholder: false,
 };
 
 export const SKILL_GROUPS: SkillGroup[] = [
@@ -60,6 +60,9 @@ export const SKILL_GROUPS: SkillGroup[] = [
     items: [
       { id: 'mysql', name: 'MySQL', iconKey: 'mysql', accent: 'blue' },
       { id: 'sqlite', name: 'SQLite', iconKey: 'sqlite', accent: 'cyan' },
+      { id: 'sql', name: 'SQL', iconKey: 'sql', accent: 'amber' },
+      { id: 'sql-server', name: 'SQL Server', iconKey: 'sql-server', accent: 'blue' },
+      { id: 'mongodb', name: 'MongoDB', iconKey: 'mongodb', accent: 'emerald' },
       { id: 'db-design', name: 'Database Design', iconKey: 'db-design', accent: 'violet' },
     ],
   },

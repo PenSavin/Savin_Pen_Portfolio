@@ -244,7 +244,7 @@ const DICTIONARY: Record<Language, Translations> = {
       subtitle:
         "I'm open to internship opportunities, collaboration, and interesting software development projects.",
       directInfoTitle: 'Direct Channels',
-      emailLabel: 'Email Address (Placeholder)',
+      emailLabel: 'Email Address',
       emailPlaceholderBadge: 'Placeholder',
       copyEmailBtn: 'Copy Email',
       copiedText: 'Copied!',
@@ -393,7 +393,7 @@ const DICTIONARY: Record<Language, Translations> = {
       subtitle:
         'ខ្ញុំបើកចំហសម្រាប់ឱកាសហាត់ការ (Internship) ការសហការ និងគម្រោងអភិវឌ្ឍសូហ្វវែរគួរឱ្យចាប់អារម្មណ៍។',
       directInfoTitle: 'បណ្តាញទំនាក់ទំនង',
-      emailLabel: 'អ៊ីមែល (Placeholder)',
+      emailLabel: 'អាសយដ្ឋានអ៊ីមែល',
       emailPlaceholderBadge: 'បណ្តោះអាសន្ន',
       copyEmailBtn: 'ចម្លងអ៊ីមែល',
       copiedText: 'បានចម្លង!',
