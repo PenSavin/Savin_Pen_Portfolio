@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <title>Pen Savin | Full Stack Developer</title>
+  <base href="/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Portfolio of Pen Savin — Full Stack Developer, third-year MIS student at SETEC Institute in Phnom Penh, Cambodia. Building modern web applications, REST APIs, and AI-powered software."
+  />
+  <meta name="author" content="Pen Savin" />
+  <meta
+    name="keywords"
+    content="Pen Savin, Full Stack Developer, Angular, TypeScript, Node.js, Express.js, FastAPI, MySQL, Phnom Penh, Cambodia, AI Dubber"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pen Savin | Full Stack Developer" />
+  <meta
+    property="og:description"
+    content="Full Stack Developer & third-year MIS student at SETEC Institute building practical web apps, REST APIs, and AI-powered solutions."
+  />
+  <meta name="theme-color" content="#050816" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ps-portfolio-theme');
+        var root = document.documentElement;
+        if (saved === 'light') {
+          root.classList.remove('dark');
+        } else {
+          root.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-500/30 selection:text-blue-200 dark:bg-[#050816] dark:text-slate-100">
+  <app-root></app-root>
+</body>
+</html>
